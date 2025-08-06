@@ -1,0 +1,113 @@
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Cards</title>
+  <style>
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      z-index: 1000;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 100px;
+      padding: 20px;
+    }
+
+    .card {
+      position: relative;
+      width: 250px;
+      padding: 20px;
+      border: 1px solid #ccc;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      border-radius: 10px;
+      background-color: white;
+    }
+
+    .card img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: red;
+      color: white;
+      font-size: 12px;
+      padding: 5px 8px;
+      border-radius: 5px;
+    }
+
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .filler {
+      height: 1000px;
+      background-color: #f4f4f4;
+      padding: 30px;
+      text-align: center;
+      font-size: 30px;
+      line-height: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Computer Science Team</h1>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <span class="badge">NEW</span>
+      <img src="01960dd6-e19d-4ef4-891f-dead72af7161.jpeg" alt="Profile 1">
+      <h2>Ankur Adhikari</h2>
+      <p>Experienced Software Engineer with over 5 years of hands-on expertise in designing, developing, and maintaining scalable web and mobile applications across various industries</p>
+      <button>Contact</button>
+    </div>
+
+    <div class="card">
+      <span class="badge">NEW</span>
+      <img src="55904e40-c471-4ec7-87bf-c4527675fcb3.jpeg" alt="Profile 2">
+      <h2>Marshal Karki</h2>
+      <p>Creative Designer and UX expert with a strong background in crafting intuitive, user-centered designs for websites and mobile apps, focusing on enhancing user experience through thoughtful visual storytelling, wireframing, and interactive prototyping.</p>
+      <button>Contact</button>
+    </div>
+
+    <div class="card">
+      <span class="badge">NEW</span>
+      <img src="cda38a30-3af4-42b6-bece-55c1a633b4ba.jpeg" alt="Profile 3">
+      <h2>Sachin Pokheral</h2>
+      <p>Results-driven Project Manager who leads with passion, integrity, and a commitment to delivering high-quality outcomes. Skilled in team coordination, strategic planning, and managing cross-functional projects from concept to completion while fostering a collaborative and motivating work environment.</p>
+      <button>Contact</button>
+    </div>
+  </div>
+
+  <div class="filler">
+    <p>We are a dynamic and collaborative software development team driven by innovation, efficiency, and a shared passion for technology. Our team combines diverse skill sets—including front-end and back-end development, UI/UX design, DevOps, and quality assurance—to build scalable, secure, and user-friendly software solutions. With a focus on agile methodologies, we prioritize clear communication, iterative improvement, and delivering high-impact results that meet both user needs and business goals. Each team member brings unique strengths and perspectives, fostering a culture of continuous learning, creative problem-solving, and technical excellence. Whether we’re launching a new product, optimizing existing systems, or tackling complex technical challenges, we’re committed to delivering quality code and meaningful solutions that drive success for our clients and users.</p>
+  </div>
+</body>
+</html>
